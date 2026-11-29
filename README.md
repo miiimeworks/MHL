@@ -273,13 +273,6 @@ Standalone companion utilities are provided alongside MHL.
 
 - **Repository** : [MIIIMESettingsSaver](https://github.com/miiimeworks/MSS)
 
-> ### MIIIME Icon Changer (MIC)
-> 
-> Change the icon of the launcher executable file after portable wrapping.  
-> 포터블 래핑 후 런쳐실행파일의 아이콘을 변경.
-
-- **Repository** : [MIIIMEIconChanger](https://github.com/miiimeworks/MIC)
-
 > ### MIIIME Universal Cleaner (MUC)
 > 
 > A tool that cleans up unnecessary files and folders according to rules defined in an INI configuration file.  
