@@ -298,18 +298,18 @@ Standalone companion utilities are provided alongside MHL.
 
 ## 🛡️ Security & Anti-virus Info
 
-### [✅ VirusTotal Analysis Report](https://www.virustotal.com/gui/file/c2d893323d3cc127ffe3c730756a2d38e855f5e995149d4ece474f272b34bc8e?nocache=1)
+### [✅ VirusTotal Analysis Report](https://www.virustotal.com/gui/file/b8d48a592273db61b21aefa7ec13a9a146be4ac44b28caaca5a9badf605986e5?nocache=1)
 
 | Status             | Details                                                                        |
 |:------------------ |:------------------------------------------------------------------------------ |
 | **Major Vendors**  | **Clean** (Passed by AhnLab V3, Kaspersky, Microsoft, Avast, ESET, etc.)       |
-| **Detection Rate** | **3 / 71** (Mostly Heuristic/Generic/Trojan-type flags)                        |
+| **Detection Rate** | **4 / 68** (Mostly Heuristic/Generic/Trojan-type flags)                        |
 | **Integrity**      | Private project; verified via hashes and VT results. 						  |
 
 > This Program was created with AutoIt. Some antivirus programs may incorrectly detect it as a virus.  
 > 본 프로그램은 AutoIt으로 제작되었습니다. 일부 백신이 바이러스로 오진 할 수 있습니다. 
 
-**File Checksum (SHA-256) :** `c2d893323d3cc127ffe3c730756a2d38e855f5e995149d4ece474f272b34bc8e`
+**File Checksum (SHA-256) :** `b8d48a592273db61b21aefa7ec13a9a146be4ac44b28caaca5a9badf605986e5`
 
 ---
 
