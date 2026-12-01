@@ -309,7 +309,8 @@ Standalone companion utilities are provided alongside MHL.
 > This Program was created with AutoIt. Some antivirus programs may incorrectly detect it as a virus.  
 > 본 프로그램은 AutoIt으로 제작되었습니다. 일부 백신이 바이러스로 오진 할 수 있습니다. 
 
-**File Checksum (SHA-256) :** `b8d48a592273db61b21aefa7ec13a9a146be4ac44b28caaca5a9badf605986e5`
+**File Checksum (SHA-256) :** `b8d48a592273db61b21aefa7ec13a9a146be4ac44b28caaca5a9badf605986e5`  
+**Archive Password (False-positive prevention) :** `miiime.com`  
 
 ---
 
