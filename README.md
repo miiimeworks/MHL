@@ -179,7 +179,7 @@ Key configuration values for the launcher behavior.
 | Section         | Description                                                                                                                                                                                 |
 | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `[Directories]` | Override default directory layout. Keys: `RunPath` (default: `App\TargetApp`), `RawDataPath` (`App\RawDat`), `ExtPath` (`App\Ext`), `DataPath` (`Dat`). All paths relative to the launcher. |
-| `[Environment]` | Environment variables and shared paths. Keys `CommonFilesDir` (default: `..\CommonFiles`) and `_MIIIMEEnvDir` (default: `..\_MIIIMEEnv`) override the `{CommonFiles}` / `{_MIIIMEEnv}` macro paths. Any other `NAME=value` sets an environment variable for the target; `PATH01`–`PATH99` extend `PATH`. Macros can be used in values. |
+| `[Environment]` | Environment variables and shared paths. `CommonFilesDir` (default: `..\CommonFiles`) overrides `{CommonFiles}`. `_MIIIMEEnvDir` / `_MIIIMEBinDir` list candidate folders for `{_MIIIMEEnv}` / `{_MIIIMEBin}`, separated by `\|`; the first existing one is used (see below). Any other `NAME=value` sets an environment variable for the target; `PATH01`–`PATH99` extend `PATH`. Macros can be used in values. |
 
 #### **[Process] Sections**
 
@@ -236,9 +236,20 @@ Key configuration values for the launcher behavior.
 Supports a macro system for path flexibility.  
 경로 유연성을 위해 매크로 시스템을 지원.
 
-* **Launcher** : `{Base}`, `{Run}`, `{Raw}`, `{Dat}`, `{Ast}`, `{Env}`, `{Res}`, `{Ext}`, `{Usr}`, `{Exe}`, `{Launcher}`, `{ExeROT13}`, `{LauncherROT13}`, `{AppName}`, `{CommonFiles}`, `{_MIIIMEEnv}`
+* **Launcher** : `{Base}`, `{Run}`, `{Raw}`, `{Dat}`, `{Ast}`, `{Env}`, `{Res}`, `{Ext}`, `{Usr}`, `{Exe}`, `{Launcher}`, `{ExeROT13}`, `{LauncherROT13}`, `{AppName}`, `{CommonFiles}`, `{_MIIIMEEnv}`, `{_MIIIMEBin}`
 * **System** : `{Windows}`, `{System32}`, `{SysWOW64}`, `{ProgramFiles}`, `{ProgramFiles(x86)}`, `{ProgramData}`, `{UserProfile}`, `{Docs}`, `{Desktop}`, `{StartMenu}`, `{Programs}`, `{CommonStartMenu}`, `{CommonPrograms}`, `{Temp}`
 * **AppData** : `{Local}`, `{LocalLow}`, `{Roaming}`
+
+**Shared folders / 공용 폴더** (relative to the launcher / 런처 폴더 기준)
+
+```ini
+[Environment]
+_MIIIMEEnvDir=..\_MIIIME\_MIIIMEEnv|_MIIIME\_MIIIMEEnv|..\_MIIIMEEnv|..\..\_MIIIMEEnv
+_MIIIMEBinDir=..\_MIIIME\_MIIIMEBin|_MIIIME\_MIIIMEBin|..\_MIIIMEBin|..\..\_MIIIMEBin
+```
+
+If no candidate exists, `..\_MIIIMEEnv` / `..\_MIIIMEBin` is used.  
+후보가 모두 없으면 `..\_MIIIMEEnv` / `..\_MIIIMEBin` 을 사용함.
 
 ---
 
@@ -329,7 +340,7 @@ This is a **private project**. No technical support is provided.
 **Developer** : MIIIME  
 **Website** : https://www.miiime.com  
 **GitHub** : [@miiimeworks](https://github.com/miiimeworks)  
-**Last Update** : 2026-11-21   
+**Last Update** : 2026-12-31   
 
 <br>
 <img width="64" height="64" alt="002" src="https://github.com/miiimeworks/M4T/blob/main/4bit_Brutal/Logo/Neon/4b_Mium_64_0_G.png?raw=true">  

@@ -124,6 +124,13 @@ Not recommended unless you have a thorough understanding of file systems and reg
 			* Usr folder is for ADVANCED USERS ONLY.
 			* Usr 폴더는 고급 사용자 전용.	
 
+Shared Folders / 공용 폴더
+   [Environment]
+   _MIIIMEEnvDir=..\_MIIIME\_MIIIMEEnv|_MIIIME\_MIIIMEEnv|..\_MIIIMEEnv|..\..\_MIIIMEEnv
+   _MIIIMEBinDir=..\_MIIIME\_MIIIMEBin|_MIIIME\_MIIIMEBin|..\_MIIIMEBin|..\..\_MIIIMEBin
+   - Macros {_MIIIMEEnv} / {_MIIIMEBin}. The first existing folder is used (relative to the launcher).
+   - 매크로 {_MIIIMEEnv} / {_MIIIMEBin}. 앞에서부터 처음 존재하는 폴더를 사용 (런처 폴더 기준).
+
 3. Customization
    - Core configuration via TargetApp_M.ini.
 
@@ -147,4 +154,4 @@ This is a **private project**. No technical support is provided.
 Developer	: MIIIME 
 Website		: https://www.miiime.com 
 GitHub		: @miiimeworks 
-Update		: 2026.11.01
+Update		: 2026.12.31
